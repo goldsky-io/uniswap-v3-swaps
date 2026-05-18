@@ -3,6 +3,8 @@ node_modules/
 src/types/
 .DS_STORE
 yarn-error.log
+.yarn/install-state.gz
+.yarn/cache
 tests/.bin/
 tests/.docker/
 tests/.latest.json
